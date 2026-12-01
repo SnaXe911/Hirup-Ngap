@@ -362,11 +362,11 @@ img {
 
 /* Khusus untuk Mangkuk Ramen (Slide 1 Desktop) */
 .slide:first-child .main-image-container {
-  transform: translate(-50%, -50%) scale(1.2);
+  transform: translate(-50%, -50%) scale(1.62);
 }
 
 .slide:first-child .title-group {
-  gap: clamp(105px, 16vw, 220px);
+  gap: clamp(145px, 21vw, 290px);
 }
 
 /* =========================================================
