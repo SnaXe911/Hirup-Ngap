@@ -63,46 +63,44 @@
 
                 <div class="grid grid-cols-3 gap-2 items-end mb-5">
                     
-                    <!-- CARD 1: Samyang Ngap -->
-                    <div onclick="openDetailModal('samyang')" class="menu-card relative bg-brandBrownCard text-white rounded-2xl pt-12 pb-4 px-1.5 text-center flex flex-col justify-between items-center shadow-lg h-[215px] active:scale-95 transition-transform duration-200 cursor-pointer">
-                        <div class="menu-photo-wrap absolute -top-9 left-1/2 -translate-x-1/2 w-[72px] h-[72px] rounded-full border-[3px] border-brandBeige shadow-xl overflow-hidden bg-brandCream z-20 flex items-center justify-center">
-                            <img src="img/samyang.png" alt="Samyang Ngap" class="w-full h-full object-contain scale-110 pointer-events-none" onerror="handleImgError(this)" />
-                            <div class="hidden w-full h-full border-2 border-dashed border-brandMaroon/50 flex-col items-center justify-center p-1 text-center bg-brandCream text-brandMaroon pointer-events-none">
-                                <i class="fa-solid fa-utensils text-xs"></i>
-                                <span class="text-[8px] font-bold leading-tight mt-0.5">Samyang</span>
-                            </div>
-                        </div>
-                        <h3 class="font-bold text-[11px] leading-snug mt-2 text-brandCream/95">Samyang Ngap with Fried Egg</h3>
-                        <div class="mt-auto"><span class="font-extrabold text-sm text-brandCream tracking-wide">RM8</span></div>
-                    </div>
+<!-- CARD 1: Samyang Ngap -->
+<div onclick="openDetailModal('samyang')" class="menu-card relative bg-brandBrownCard text-white rounded-2xl pt-12 pb-4 px-1.5 text-center flex flex-col justify-between items-center shadow-lg h-[215px] active:scale-95 transition-transform duration-200 cursor-pointer">
+    <div class="menu-photo-wrap absolute -top-11 left-1/2 -translate-x-1/2 w-[84px] h-[84px] rounded-full border-[3px] border-brandBeige shadow-xl overflow-hidden bg-brandCream z-20 flex items-center justify-center">
+        <img src="img/samyang.png" alt="Samyang Ngap" class="w-full h-full object-contain scale-110 pointer-events-none" onerror="handleImgError(this)" />
+        <div class="hidden w-full h-full border-2 border-dashed border-brandMaroon/50 flex-col items-center justify-center p-1 text-center bg-brandCream text-brandMaroon pointer-events-none">
+            <i class="fa-solid fa-utensils text-xs"></i>
+            <span class="text-[8px] font-bold leading-tight mt-0.5">Samyang</span>
+        </div>
+    </div>
+    <h3 class="font-bold text-[11px] leading-snug mt-[28px] text-brandCream/95">Samyang Ngap with Fried Egg</h3>
+    <div class="mt-auto"><span class="font-extrabold text-sm text-brandCream tracking-wide">RM8</span></div>
+</div>
 
-                    <!-- CARD 2: Hirup Peach Tea Sparkling -->
-                    <div onclick="openDetailModal('peach')" class="menu-card relative bg-brandMaroonCard text-white rounded-2xl pt-12 pb-4 px-1.5 text-center flex flex-col justify-between items-center shadow-lg h-[215px] active:scale-95 transition-transform duration-200 cursor-pointer">
-                        <div class="menu-photo-wrap absolute -top-11 left-1/2 -translate-x-1/2 w-[68px] h-[90px] z-20">
-                            <img src="img/peach.png" alt="Hirup Peach Tea Sparkling" class="w-full h-full object-contain filter drop-shadow-lg pointer-events-none" onerror="handleImgError(this)" />
-                            <div class="hidden w-full h-full rounded-xl border-2 border-dashed border-brandBeige/60 flex-col items-center justify-center p-1 text-center bg-brandCream text-brandMaroon shadow-md pointer-events-none">
-                                <i class="fa-solid fa-wine-glass text-xs"></i>
-                                <span class="text-[8px] font-bold leading-tight mt-0.5">Peach Tea</span>
-                            </div>
-                        </div>
-                        <h3 class="font-bold text-[11px] leading-snug mt-2 text-brandCream/95">Hirup Peach Tea Sparkling</h3>
-                        <div class="mt-auto"><span class="font-extrabold text-sm text-brandCream tracking-wide">RM3</span></div>
-                    </div>
+<!-- CARD 2: Hirup Peach Tea Sparkling -->
+<div onclick="openDetailModal('peach')" class="menu-card relative bg-brandMaroonCard text-white rounded-2xl pt-12 pb-4 px-1.5 text-center flex flex-col justify-between items-center shadow-lg h-[215px] active:scale-95 transition-transform duration-200 cursor-pointer">
+    <div class="menu-photo-wrap absolute -top-14 left-1/2 -translate-x-1/2 w-[80px] h-[106px] z-20">
+        <img src="img/peach.png" alt="Hirup Peach Tea Sparkling" class="w-full h-full object-contain filter drop-shadow-lg pointer-events-none" onerror="handleImgError(this)" />
+        <div class="hidden w-full h-full rounded-xl border-2 border-dashed border-brandBeige/60 flex-col items-center justify-center p-1 text-center bg-brandCream text-brandMaroon shadow-md pointer-events-none">
+            <i class="fa-solid fa-wine-glass text-xs"></i>
+            <span class="text-[8px] font-bold leading-tight mt-0.5">Peach Tea</span>
+        </div>
+    </div>
+    <h3 class="font-bold text-[11px] leading-snug mt-[28px] text-brandCream/95">Hirup Peach Tea Sparkling</h3>
+    <div class="mt-auto"><span class="font-extrabold text-sm text-brandCream tracking-wide">RM3</span></div>
+</div>
 
-                    <!-- CARD 3: Hirup Berry Sparkling -->
-                    <div onclick="openDetailModal('berry')" class="menu-card relative bg-brandBrownCard text-white rounded-2xl pt-12 pb-4 px-1.5 text-center flex flex-col justify-between items-center shadow-lg h-[215px] active:scale-95 transition-transform duration-200 cursor-pointer">
-                        <div class="menu-photo-wrap absolute -top-11 left-1/2 -translate-x-1/2 w-[68px] h-[90px] z-20">
-                            <img src="img/berry.png" alt="Hirup Berry Sparkling" class="w-full h-full object-contain filter drop-shadow-lg pointer-events-none" onerror="handleImgError(this)" />
-                            <div class="hidden w-full h-full rounded-xl border-2 border-dashed border-brandBeige/60 flex-col items-center justify-center p-1 text-center bg-brandCream text-brandMaroon shadow-md pointer-events-none">
-                                <i class="fa-solid fa-whiskey-glass text-xs"></i>
-                                <span class="text-[8px] font-bold leading-tight mt-0.5">Berry</span>
-                            </div>
-                        </div>
-                        <h3 class="font-bold text-[11px] leading-snug mt-2 text-brandCream/95">Hirup Berry Sparkling</h3>
-                        <div class="mt-auto"><span class="font-extrabold text-sm text-brandCream tracking-wide">RM3</span></div>
-                    </div>
-
-                </div>
+<!-- CARD 3: Hirup Berry Sparkling -->
+<div onclick="openDetailModal('berry')" class="menu-card relative bg-brandBrownCard text-white rounded-2xl pt-12 pb-4 px-1.5 text-center flex flex-col justify-between items-center shadow-lg h-[215px] active:scale-95 transition-transform duration-200 cursor-pointer">
+    <div class="menu-photo-wrap absolute -top-14 left-1/2 -translate-x-1/2 w-[80px] h-[106px] z-20">
+        <img src="img/berry.png" alt="Hirup Berry Sparkling" class="w-full h-full object-contain filter drop-shadow-lg pointer-events-none" onerror="handleImgError(this)" />
+        <div class="hidden w-full h-full rounded-xl border-2 border-dashed border-brandBeige/60 flex-col items-center justify-center p-1 text-center bg-brandCream text-brandMaroon shadow-md pointer-events-none">
+            <i class="fa-solid fa-whiskey-glass text-xs"></i>
+            <span class="text-[8px] font-bold leading-tight mt-0.5">Berry</span>
+        </div>
+    </div>
+    <h3 class="font-bold text-[11px] leading-snug mt-[28px] text-brandCream/95">Hirup Berry Sparkling</h3>
+    <div class="mt-auto"><span class="font-extrabold text-sm text-brandCream tracking-wide">RM3</span></div>
+</div>
             </div>
 
         </div>
