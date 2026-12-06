@@ -40,7 +40,7 @@
           />
 
           <img
-            src="img home/RAMEN CARBONARA.png"
+            src="img home/ramen.png"
             alt="Samyang Carbonara dengan Telur Mata Lembu"
             class="noodle-bowl"
           />
@@ -61,7 +61,7 @@
         <div class="hero-content">
           <span class="about-label">About us</span>
           <p class="about-text">
-            Hirup and Ngap brings you creamy,spicy samyang
+            Hirup and Ngap brings you creamy, spicy samyang
             carbonara with Fried egg
             and refreshing fizzy drinks in peach tea and Berry
             flavours. Our goal is to
@@ -72,7 +72,7 @@
         </div>
       </section>
 
-      <!-- Bahagian Tengah: Carousel Auto 12 Gambar dengan Kotak Burgundy Bergerak Bersama -->
+      <!-- Bahagian Tengah: Carousel Auto 12 Gambar Selang-Seli Tanpa Jarak -->
       <section class="showcase-band" aria-label="Galeri Carousel Auto 12 Gambar">
         <button type="button" class="carousel-arrow prev" id="prevBtn" aria-label="Gambar Sebelumnya">
           &#10094;
@@ -127,11 +127,11 @@
     </main>
 
     <!-- Bottom Navigation -->
-	<a href="index.html" class="nav-btn">
     <nav class="bottom-nav">
-      <img src="image/logo.png" alt="Hirup & Ngap Logo" class="nav-logo">
-		</a>
-      
+      <a href="index.html" class="nav-logo-link" aria-label="Utama">
+        <img src="image/logo.png" alt="Hirup &amp; Ngap Logo" class="nav-logo" />
+      </a>
+
       <div class="nav-links">
         <!-- Menu Icon -->
         <a href="menu.html" class="nav-btn">
@@ -147,7 +147,7 @@
         </a>
 
         <!-- Home Icon -->
-        <a href="about us.html" class="nav-btn">
+        <a href="about us.html" class="nav-btn active">
           <div class="icon-wrapper">
             <svg viewBox="0 0 24 24" class="nav-svg">
               <path d="M3 10.5L12 3L21 10.5"></path>
@@ -159,7 +159,7 @@
         </a>
 
         <!-- Location Icon -->
-        <a href="location.html" class="nav-btn active">
+        <a href="location.html" class="nav-btn">
           <div class="icon-wrapper">
             <svg viewBox="0 0 24 24" class="nav-svg">
               <path d="M12 21.5C12 21.5 18.5 14.8 18.5 9.5C18.5 5.91 15.59 3 12 3C8.41 3 5.5 5.91 5.5 9.5C5.5 14.8 12 21.5 12 21.5Z"></path>
@@ -206,8 +206,7 @@
 
     function getStepWidth() {
       const firstCard = track.querySelector('.menu-card');
-      const gap = parseFloat(getComputedStyle(track).gap) || 0;
-      return firstCard.getBoundingClientRect().width + gap;
+      return firstCard.getBoundingClientRect().width;
     }
 
     function autoAnimate() {
@@ -223,8 +222,10 @@
 
       track.style.transform = `translate3d(-${scrollPos}px, 0, 0)`;
 
-      const activeIndex = Math.round(scrollPos / stepWidth) % totalSlides;
-      dots.forEach((d, i) => d.classList.toggle('active', i === activeIndex));
+      if (stepWidth > 0) {
+        const activeIndex = Math.round(scrollPos / stepWidth) % totalSlides;
+        dots.forEach((d, i) => d.classList.toggle('active', i === activeIndex));
+      }
 
       requestAnimationFrame(autoAnimate);
     }
@@ -234,13 +235,17 @@
     nextBtn.addEventListener('click', () => {
       const stepWidth = getStepWidth();
       const loopWidth = stepWidth * totalSlides;
-      scrollPos = (scrollPos + stepWidth) % loopWidth;
+      if (loopWidth > 0) {
+        scrollPos = (scrollPos + stepWidth) % loopWidth;
+      }
     });
 
     prevBtn.addEventListener('click', () => {
       const stepWidth = getStepWidth();
       const loopWidth = stepWidth * totalSlides;
-      scrollPos = (scrollPos - stepWidth + loopWidth) % loopWidth;
+      if (loopWidth > 0) {
+        scrollPos = (scrollPos - stepWidth + loopWidth) % loopWidth;
+      }
     });
 
     viewport.addEventListener('mouseenter', () => {
@@ -260,7 +265,7 @@
       const diff = touchStartX - e.changedTouches[0].clientX;
       const stepWidth = getStepWidth();
       const loopWidth = stepWidth * totalSlides;
-      if (Math.abs(diff) > 30) {
+      if (Math.abs(diff) > 30 && loopWidth > 0) {
         scrollPos = diff > 0
           ? (scrollPos + stepWidth) % loopWidth
           : (scrollPos - stepWidth + loopWidth) % loopWidth;
