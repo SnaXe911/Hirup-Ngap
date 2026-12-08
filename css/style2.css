@@ -93,7 +93,8 @@ body {
 
 .drink-cup {
   position: absolute;
-  width: 62%;
+  width: 64%;
+  top: 38%;
   height: auto;
   object-fit: contain;
   z-index: 2;
@@ -101,16 +102,13 @@ body {
 }
 
 .drink-peach {
-  top: -13%;
-  left: -13%;
+  left: -14%;
   transform: rotate(-13deg);
 }
 
 .drink-berry {
-  width: 69%;
-  top: -26%;
-  right: -17%;
-  transform: rotate(14deg);
+  right: -14%;
+  transform: rotate(13deg);
 }
 
 .noodle-bowl {
@@ -445,18 +443,16 @@ body {
   }
 
   .drink-cup {
-    width: 58%;
+    width: 60%;
+    top: 40%;
   }
 
   .drink-peach {
-    top: -11%;
-    left: -9%;
+    left: -10%;
   }
 
   .drink-berry {
-    width: 64%;
-    top: -23%;
-    right: -13%;
+    right: -10%;
   }
 
   .chili-large {

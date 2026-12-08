@@ -4,7 +4,7 @@ const menuData = {
     samyang: {
         title: "SAMYANG NGAP WITH FRIED EGG",
         price: "RM8",
-        img: "img/ramen.png",
+        img: "img/ramen1.png",
         icon: "fa-bowl-food",
         desc: "Enjoy a delicious bowl of creamy and spicy Samyang Carbonara ramen topped with a freshly fried egg. The rich, creamy sauce blends perfectly with the spicy flavour of the noodles, creating a satisfying meal for ramen lovers. Perfect for students who crave something flavourful and filling!",
         highlights: [
@@ -19,7 +19,7 @@ const menuData = {
     peach: {
         title: "HIRUP PEACH TEA SPARKLING",
         price: "RM3",
-        img: "img/peach.png",
+        img: "img/peach1.png",
         icon: "fa-wine-glass",
         desc: "Refresh yourself with our Hirup Peach Tea Sparkling, a delightful combination of sweet peach flavour, refreshing tea and sparkling fizz. Every sip offers a light, fruity taste with a bubbly sensation that makes it the perfect drink to enjoy on a warm day. It's refreshing, flavourful and perfect for quenching your thirst!",
         highlights: [
@@ -34,7 +34,7 @@ const menuData = {
     berry: {
         title: "HIRUP BERRY SPARKLING",
         price: "RM3",
-        img: "img/berry.png",
+        img: "img/berry1.png",
         icon: "fa-whiskey-glass",
         desc: "Enjoy the refreshing taste of our Hirup Berry Sparkling, a delicious blend of sweet and tangy berry flavour with a sparkling fizzy twist. Its fruity taste and bubbly sensation make every sip refreshing and enjoyable. Perfect for students who want a cool and refreshing drink to brighten up their day!",
         highlights: [
@@ -99,14 +99,8 @@ function openDetailModal(key) {
     fallback.classList.remove('flex');
     modalImg.src = item.img;
 
-    // Move Berry photo higher (-translate-y-4) while keeping its 1.55x scale
-    if (key === 'berry') {
-        modalImg.className = 'w-full h-full object-contain scale-[1.55] -translate-y-4 transition-transform duration-200';
-    } else if (key === 'peach') {
-        modalImg.className = 'w-full h-full object-contain scale-[1.35] transition-transform duration-200';
-    } else {
-        modalImg.className = 'w-full h-full object-contain transition-transform duration-200';
-    }
+    // Unified size and centered position for Ramen, Peach, and Berry
+    modalImg.className = 'w-full h-full object-contain scale-110 transition-transform duration-200';
 
     document.getElementById('modal-fallback-icon').className = `fa-solid ${item.icon} text-4xl mb-2`;
     document.getElementById('modal-fallback-src').textContent = `src="${item.img}"`;
