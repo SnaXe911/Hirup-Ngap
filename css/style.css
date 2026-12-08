@@ -376,6 +376,21 @@ img {
   gap: clamp(145px, 21vw, 290px);
 }
 
+/* Khusus untuk Cawan Berry (Slide 2 Desktop) */
+.slide:nth-child(2) .main-image-container {
+  width: clamp(340px, 46vw, 560px);
+  height: clamp(500px, 68vw, 800px);
+  transform: translate(-50%, -57%) rotate(6deg);
+}
+
+/* Khusus untuk Cawan Peach (Slide 3 Desktop - Anjak ke Kanan Sedikit) */
+.slide:nth-child(3) .main-image-container {
+  left: 51.5%;
+  width: clamp(305px, 41.5vw, 505px);
+  height: clamp(450px, 61vw, 725px);
+  transform: translate(-50%, -55%) rotate(6deg);
+}
+
 /* =========================================================
    ZON 2: MOBILE (SUSUNAN DESKTOP BERPUSAT DI TENGAH SKRIN)
    ========================================================= */
@@ -446,6 +461,21 @@ img {
     width: 23.5vw;
     height: 23.5vw;
     transform: translate(-50%, -50%) scale(1.16);
+  }
+
+  /* Cawan Berry Mobile */
+  .slide:nth-child(2) .main-image-container {
+    width: 45vw;
+    height: 64vw;
+    transform: translate(-50%, -57%) rotate(6deg);
+  }
+
+  /* Cawan Peach Mobile - Anjak ke Kanan Sedikit */
+  .slide:nth-child(3) .main-image-container {
+    left: 51.5%;
+    width: 40.5vw;
+    height: 58vw;
+    transform: translate(-50%, -55%) rotate(6deg);
   }
 
   /* --- SLIDE 1: CILI --- */

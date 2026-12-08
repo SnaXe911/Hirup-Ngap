@@ -58,7 +58,7 @@ body {
   margin: 0 auto 22px;
   background-color: var(--burgundy);
   border-radius: 34px;
-  padding: 36px 56px 42px;
+  padding: 46px 56px 42px;
   display: grid;
   grid-template-columns: 1.25fr 0.95fr;
   align-items: center;
@@ -93,7 +93,7 @@ body {
 
 .drink-cup {
   position: absolute;
-  width: 33%;
+  width: 62%;
   height: auto;
   object-fit: contain;
   z-index: 2;
@@ -101,14 +101,15 @@ body {
 }
 
 .drink-peach {
-  top: 10%;
-  left: 4%;
+  top: -13%;
+  left: -13%;
   transform: rotate(-13deg);
 }
 
 .drink-berry {
-  top: 10%;
-  right: 3%;
+  width: 69%;
+  top: -26%;
+  right: -17%;
   transform: rotate(14deg);
 }
 
@@ -151,13 +152,13 @@ body {
 
 .chili-large {
   width: 24%;
-  top: 30%;
+  top: 47%;
   left: -10%;
 }
 
 .chili-small {
   width: 13%;
-  bottom: 7%;
+  bottom: -4%;
   left: 16%;
 }
 
@@ -227,7 +228,6 @@ body {
 
 /* Kad Ganjil (1, 3, 5...): Burgundy & Kedudukan Atas */
 .menu-card:nth-child(odd) {
-
   background-color: var(--burgundy);
   margin-top: 0;
   z-index: 1;
@@ -436,7 +436,7 @@ body {
     justify-content: center;
     border-radius: 26px;
     margin: 0 auto 14px;
-    padding: 20px 18px 24px;
+    padding: 34px 18px 24px;
     gap: 16px;
   }
 
@@ -444,9 +444,29 @@ body {
     max-width: 270px;
   }
 
+  .drink-cup {
+    width: 58%;
+  }
+
+  .drink-peach {
+    top: -11%;
+    left: -9%;
+  }
+
+  .drink-berry {
+    width: 64%;
+    top: -23%;
+    right: -13%;
+  }
+
   .chili-large {
     width: 21%;
+    top: 47%;
     left: -5%;
+  }
+
+  .chili-small {
+    bottom: -4%;
   }
 
   .hero-content {
